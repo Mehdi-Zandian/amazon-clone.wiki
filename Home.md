@@ -12,4 +12,5 @@ It is my Amazon clone project built with ReactJS and Fake Store API.
 # Screen shots of Amazon Clone :
 
 1- Home Page (1/2) :
-![home page -1](https://github.com/Mehdi-Zandian/mobile-tech/blob/main/Images/ScreenShots/1.jpg)
+
+![home page -1](https://github.com/Mehdi-Zandian/amazon-clone/blob/main/src/assets/screenshots/1.jpg)
